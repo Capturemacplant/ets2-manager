@@ -1,0 +1,15 @@
+ets2
+manager
+windows
+offline-game-utility
+windows-game-tools
+game-companion
+local-data
+quick-setup
+single-player-helper
+settings-panel
+progress-tracker
+gaming-tools
+ets2-manager-windows
+game-settings-panel
+local-game-utility
