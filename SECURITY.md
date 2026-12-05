@@ -1,6 +1,6 @@
 # Security
 
-Ets2 Manager is a local, offline utility. It does not collect analytics and does not
+ETS2 Manager is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting

@@ -2,6 +2,6 @@
 
 ## 1.0.0 — 2026-12-05
 
-- First public build of Ets2 Manager.
+- First public build of ETS2 Manager.
 - Six core features, three-step setup and a compact offline panel.
 - Landing page, documentation and search topics prepared for release.

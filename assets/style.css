@@ -1,15 +1,15 @@
 
 :root{
-  --bg:#120f19;
-  --panel:#201d27;
-  --ink:#f5f0fb;
-  --ink-2:#f5f0fb;
-  --muted:#a89fb8;
-  --accent:#f0abfc;
-  --accent2:#818cf8;
-  --line:#2d2a34;
-  --line-strong:#4d4a54;
-  --radius:10px;
+  --bg:#eef1f4;
+  --panel:#ffffff;
+  --ink:#1b222a;
+  --ink-2:#1b222a;
+  --muted:#5d6773;
+  --accent:#2f5d8a;
+  --accent2:#b07a3a;
+  --line:#d5d8dc;
+  --line-strong:#b7bbbf;
+  --radius:16px;
   --display:'Bricolage Grotesque','Segoe UI',sans-serif;
   --body:'Inter','Segoe UI',sans-serif;
 }
