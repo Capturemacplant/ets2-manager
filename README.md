@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://capturemacplant.github.io/ets2-manager/"><img src="assets/hero.svg" alt="ETS2 Manager panel preview" width="920"></a>
+<a href="https://capturemacplant.github.io/ets2-manager/"><img src="assets/hero.svg" alt="ETS2 Manager preview banner" width="920"></a>
 </div>
 
 ## At a glance
@@ -71,24 +71,24 @@ If Windows refuses to write the settings folder, approve the elevation prompt on
 ## Answers
 
 <details>
-<summary>Does ETS2 Manager need an internet connection?</summary>
+<summary>Which ETS2 version does this work with?</summary>
 
-No. Every list, counter and note is written to a small folder on the machine you use, so Ets2 sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+The panel is not wired into the ETS2 binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it see or change my game files?</summary>
+<summary>Will ETS2 online protection notice ETS2 Manager?</summary>
 
-It does not read or modify the Ets2 directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits ETS2 files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will my data survive a restart?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+Everything lives in a data folder next to ETS2 Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>How is this different from a spreadsheet?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-The rows are pre-built around Ets2: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Not affiliated
